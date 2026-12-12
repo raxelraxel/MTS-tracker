@@ -13,6 +13,20 @@ record_date,val_current,val_same_month_avg,anomaly_same_month,yoy_change_current
 2026-11-30 00:00:00,54898.11,41118.97,1,-8012.88,-398.86,3,-8012.88,239.08,1,outlays_medicaid,5,Outlays for Medicaid the federal-state health insurance program for low-income individuals (MTS Table 5).
 2026-11-30 00:00:00,26708.48,47607.84,1,-103585.86,5311.17,2,-103585.86,767.64,2,outlays_supp_med_trust,5,Outlays from the Medicare Supplementary Medical Insurance Trust Fund covering Medicare Parts B and D (MTS Table 5).
 2026-11-30 00:00:00,-454.57,5989.79,2,1613.37,171.94,2,1613.37,-39.36,1,outlays_ptc,5,Outlays for the Premium Tax Credit which subsidizes health insurance purchased through ACA marketplaces (MTS Table 5).
+2026-11-30 00:00:00,72740.29,57893.95,1,-51251.0,-15247.69,3,-51251.0,574.43,3,dod_mil,7,Outlays for the Department of Defense military programs (MTS Table 3).
+2026-11-30 00:00:00,-9220.13,-7927.82,1,45976.79,22135.58,2,45976.79,-385.92,3,undistributed_offsets_other,6,Other undistributed offsetting receipts that reduce gross outlays (MTS Table 3).
+2026-11-30 00:00:00,138522.42,97397.88,2,15966.55,9587.74,3,15966.55,387.49,1,total_outlays_off,6,Total off-budget federal outlays primarily Social Security benefit payments (MTS Table 3).
+2026-11-30 00:00:00,-35559.42,-19661.99,2,-7978.55,-3860.66,3,-7978.55,-216.14,1,deficit_off,6,Off-budget deficit or surplus for the period primarily reflecting Social Security trust fund balances (MTS Table 3).
+2026-11-30 00:00:00,179598.18,114757.3,3,-6778.17,-39042.7,1,-6778.17,860.1,1,individual_income_tax,5,Federal individual income tax receipts reported as residual of combined tax payments minus estimated Social Security and Medicare taxes (MTS Table 3).
+2026-11-30 00:00:00,18925.44,19485.09,1,-12217.86,-3386.46,2,-12217.86,159.27,2,usda,5,Outlays for the U.S. Department of Agriculture (MTS Table 3).
+2026-11-30 00:00:00,103240.52,125519.27,1,-154137.08,8383.09,2,-154137.08,1268.34,2,hhs,5,Outlays for the U.S. Department of Health and Human Services (MTS Table 3).
+2026-11-30 00:00:00,129743.76,52424.49,3,14282.51,5331.07,1,14282.51,711.23,1,debt_interest_gross,5,Gross interest payments on the federal public debt (MTS Table 3).
+2026-11-30 00:00:00,16562.32,21815.37,1,-37779.27,1077.41,2,-37779.27,315.86,2,va,5,Outlays for the U.S. Department of Veterans Affairs (MTS Table 3).
+2026-11-30 00:00:00,-1553.03,5976.49,1,-14605.73,1279.29,2,-14605.73,61.18,2,civil_defense,5,Outlays for civil defense programs (MTS Table 3).
+2026-11-30 00:00:00,-18467.43,-4405.05,3,-7315.18,-4988.6,1,-7315.18,-81.33,1,undistributed_offsets_interest,5,Undistributed offsetting receipts from interest credited to federal trust funds (MTS Table 3).
+2026-11-30 00:00:00,54898.11,41118.97,1,-8012.88,-398.86,3,-8012.88,239.08,1,outlays_medicaid,5,Outlays for Medicaid the federal-state health insurance program for low-income individuals (MTS Table 5).
+2026-11-30 00:00:00,26708.48,47607.84,1,-103585.86,5311.17,2,-103585.86,767.64,2,outlays_supp_med_trust,5,Outlays from the Medicare Supplementary Medical Insurance Trust Fund covering Medicare Parts B and D (MTS Table 5).
+2026-11-30 00:00:00,-454.57,5989.79,2,1613.37,171.94,2,1613.37,-39.36,1,outlays_ptc,5,Outlays for the Premium Tax Credit which subsidizes health insurance purchased through ACA marketplaces (MTS Table 5).
 2026-10-31 00:00:00,123991.28,73141.64,3,39770.31,8962.88,2,39770.31,263.35,3,dod_mil,8,Outlays for the Department of Defense military programs (MTS Table 3).
 2026-10-31 00:00:00,19217.23,8725.91,1,13306.83,325.62,3,13306.83,24.1,3,customs,7,Customs duties and fees collected on imports (MTS Table 3).
 2026-10-31 00:00:00,-55196.92,-30063.4,2,-45892.79,-18759.52,2,-45892.79,-24.75,3,undistributed_offsets_other,7,Other undistributed offsetting receipts that reduce gross outlays (MTS Table 3).
