@@ -29,6 +29,6 @@
   },
   {
     "record_date": "2026-11-30 00:00:00",
-    "summary": "For the month of 2026-11-30, potential anomalies were found for 13 line items. Anomalies were found in the following items:\n- **dod_mil**: high\u2011likelihood YoY and MoM anomalies (YoY change \u2013$51,251 vs avg \u2013$15,247, MoM change \u2013$51,251 vs avg $574, both substantially lower), Outlays for the Department of Defense military programs (MTS Table 3).  \n- **undistributed_offsets_other**: medium\u2011likelihood YoY anomaly (YoY change $45,977 vs avg $22,136, higher) and high\u2011likelihood MoM anomaly (MoM change $45,977 vs avg \u2013$386, higher), Other undistributed offsetting receipts that reduce gross outlays (MTS Table 3).  \n- **total_outlays_off**: medium\u2011likelihood month anomaly (current"
+    "summary": "For the month of 2026\u201111\u201130, potential anomalies were found for 14 line items. Anomalies were found in the following items:\n- **dod_mil** (Outlays for the Department of Defense military programs) shows high\u2011likelihood year\u2011over\u2011year and month\u2011over\u2011month anomalies, with current changes of \u2013$51,251\u202fM versus historic averages of \u2013$15,247\u202fM and $574\u202fM respectively, both lower.\n- **undistributed_offsets_other** (Other undistributed offsetting receipts that reduce gross outlays) shows a medium\u2011likelihood year\u2011over\u2011year anomaly (current change $45,977\u202fM vs historic $22,136\u202fM, higher)"
   }
 ]
